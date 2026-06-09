@@ -1,0 +1,25 @@
+meta {
+  name: tasks deletar
+  type: http
+  seq: 7
+}
+
+delete {
+  url: http://localhost:3333/tasks/2
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: oat_MQ.dDNGdnpNY08zbV9lRHgzZUxqY0tGZmhtUGZQd2JnNTcyYWxQVkNVZTM4NzQyODM2NzM
+}
+
+body:json {
+  {
+    "concluida": false
+  }
+}
+
+settings {
+  encodeUrl: true
+}

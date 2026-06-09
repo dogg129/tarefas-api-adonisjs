@@ -1,0 +1,26 @@
+meta {
+  name: tasks
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:3333/tasks
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: oat_MQ.dDNGdnpNY08zbV9lRHgzZUxqY0tGZmhtUGZQd2JnNTcyYWxQVkNVZTM4NzQyODM2NzM
+}
+
+body:json {
+  {
+    "titulo": "correr 10 min",
+    "concluida": true
+  }
+}
+
+settings {
+  encodeUrl: true
+}
